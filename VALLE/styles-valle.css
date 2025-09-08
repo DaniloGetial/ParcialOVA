@@ -1,0 +1,14 @@
+:root{--valle-bg:#f7fff5;--valle-accent:#1f8f3b;--text:#1b1b1b}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter, 'Segoe UI', Roboto, Arial, sans-serif;background:var(--valle-bg);color:var(--text)}
+.container{max-width:1000px;margin:0 auto;padding:1rem}
+.site-header{background:var(--valle-accent);color:white;padding:1rem}
+.site-header h1{margin:0}
+.dept-hero{background:white;padding:1rem;border-radius:8px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.dept-img{width:100%;height:auto;border-radius:6px;margin-top:.75rem}
+.dept-info{margin-top:1rem;background:white;padding:1rem;border-radius:8px}
+.back-link{display:inline-block;margin-top:1rem;text-decoration:none;color:var(--valle-accent);font-weight:600}
+@media(max-width:700px){.container{padding:.75rem}}
+
+
+
